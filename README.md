@@ -2,7 +2,7 @@
 
 Interactive prototype for the Lab2Market Prairies Validate stakeholder management application.
 
-🌐 **Live Demo**: [View Prototype](https://yourusername.github.io/l2m-prairies-prototype)
+🌐 **Live Demo**: [View Prototype](https://lab2marketprairies.github.io/l2m-prairies-prototype)
 
 ## Features
 
@@ -45,7 +45,7 @@ Changes will appear on GitHub Pages within 1-2 minutes.
 
 ## Documentation
 
-See [README.md](README.md) for complete documentation.
+See [DEPLOY.md](DEPLOY.md) for deployment instructions.
 
 ---
 
