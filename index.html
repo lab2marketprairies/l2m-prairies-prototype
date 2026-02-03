@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab2Market Prairies Validate - Cohort 7</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">L2M</div>
+          <span>Lab2Market Prairies</span>
+        </a>
+        
+        <button class="mobile-menu-toggle">☰</button>
+        
+        <nav>
+          <ul class="nav">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="pages/about.html" class="nav-link">About</a></li>
+            <li><a href="pages/tech-stack.html" class="nav-link">Tech Stack</a></li>
+            <li><a href="pages/support-materials.html" class="nav-link">Support Materials</a></li>
+            <li><a href="pages/bootcamp.html" class="nav-link">Pre-Program</a></li>
+            <li><a href="pages/core-program.html" class="nav-link">Core Program</a></li>
+            <li><a href="pages/team-folders.html" class="nav-link">Team Folders</a></li>
+          </ul>
+        </nav>
+        
+        <div class="user-menu">
+          <div class="user-avatar" title="User Profile">👤</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Edit Mode Toggle -->
+  <div class="edit-mode-toggle">
+    <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+      <input type="checkbox" id="edit-mode-toggle">
+      <span style="font-size: 14px; font-weight: 600;">Edit Mode</span>
+    </label>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Lab2Market Prairies Validate - Cohort 7</h1>
+      <p>Program Duration: September 2024 - December 2024</p>
+      <a href="#program-scheduling" class="btn btn-primary">View Program Schedule & Details</a>
+    </div>
+  </section>
+
+  <!-- Reminders & Support Hours -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <!-- Reminders Card -->
+        <div class="card card-accent accent-sky editable" id="reminders-card" data-edit-type="Reminders">
+          <div class="card-header">
+            <div class="card-icon" style="background-color: rgba(115, 205, 217, 0.2); color: #73CDD9;">🔔</div>
+            <h3 class="card-title">Reminders</h3>
+          </div>
+          <ul style="list-style: none; padding: 0;">
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--color-polar);">
+              <strong>High Priority:</strong> Submit Phase 1 Progress Report by Oct 15
+            </li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--color-polar);">
+              <strong>Medium Priority:</strong> Register for Upcoming Bootcamp Workshop
+            </li>
+            <li style="padding: 12px 0;">
+              <strong>Low Priority:</strong> Review Updated Team Folder Access
+            </li>
+          </ul>
+          <div class="edit-indicator">✏️</div>
+        </div>
+
+        <!-- Drop-in Support Hours Card -->
+        <div class="card card-accent accent-primary editable" id="support-hours-card" data-edit-type="Support Hours">
+          <div class="card-header">
+            <div class="card-icon" style="background-color: rgba(195, 179, 137, 0.2); color: #C3B389;">📅</div>
+            <h3 class="card-title">Drop-in Support Hours</h3>
+          </div>
+          <div style="margin-bottom: 16px;">
+            <p style="margin-bottom: 8px;"><strong>Mondays:</strong> 1:00 PM - 3:00 PM</p>
+            <p style="margin-bottom: 8px;"><strong>Wednesdays:</strong> 10:00 AM - 12:00 PM</p>
+            <p style="margin-bottom: 8px;"><strong>Fridays:</strong> 2:00 PM - 4:00 PM</p>
+          </div>
+          <a href="#" class="btn btn-secondary" style="width: 100%;">Join Meeting</a>
+          <div class="edit-indicator">✏️</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Display -->
+  <section class="section" style="background-color: var(--color-polar);">
+    <div class="container">
+      <h2 class="section-title">SCHEDULE DISPLAY</h2>
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+          <h3 style="margin: 0;">October 2024</h3>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn btn-text">← Prev</button>
+            <button class="btn btn-text">Next →</button>
+          </div>
+        </div>
+        
+        <!-- Calendar Grid -->
+        <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px;">
+          <!-- Day Headers -->
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Sun</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Mon</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Tue</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Wed</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Thu</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Fri</div>
+          <div style="text-align: center; font-weight: 600; padding: 8px;">Sat</div>
+          
+          <!-- Calendar Days (simplified) -->
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px;"></div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px;"></div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px; background-color: white;">
+            <div style="font-weight: 600; margin-bottom: 4px;">1</div>
+          </div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px; background-color: white;">
+            <div style="font-weight: 600; margin-bottom: 4px;">2</div>
+            <div style="background-color: #FDEF52; padding: 4px; border-radius: 4px; font-size: 12px; margin-bottom: 2px;">Bootcamp: Market Discovery</div>
+          </div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px; background-color: white;">
+            <div style="font-weight: 600; margin-bottom: 4px;">3</div>
+          </div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px; background-color: white;">
+            <div style="font-weight: 600; margin-bottom: 4px;">4</div>
+            <div style="background-color: #73CDD9; padding: 4px; border-radius: 4px; font-size: 12px; color: white;">Core Program: Business Model Canvas</div>
+          </div>
+          <div class="calendar-day" style="padding: 12px; border: 1px solid var(--color-polar); border-radius: 4px; min-height: 80px; background-color: white;">
+            <div style="font-weight: 600; margin-bottom: 4px;">5</div>
+          </div>
+        </div>
+        
+        <!-- Legend -->
+        <div style="display: flex; gap: 24px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--color-polar);">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 16px; height: 16px; background-color: #FDEF52; border-radius: 4px;"></div>
+            <span style="font-size: 14px;">Bootcamp</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 16px; height: 16px; background-color: #73CDD9; border-radius: 4px;"></div>
+            <span style="font-size: 14px;">Core Program</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 16px; height: 16px; background-color: #C3B389; border-radius: 4px;"></div>
+            <span style="font-size: 14px;">Support Hours</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Scheduling -->
+  <section class="section" id="program-scheduling">
+    <div class="container">
+      <h2 class="section-title">PROGRAM SCHEDULING</h2>
+      
+      <div class="accordion">
+        <!-- Phase 1 -->
+        <div class="accordion-item active">
+          <div class="accordion-header">
+            <h3 class="accordion-title">Phase 1: Pre-Program (Bootcamp)</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p><strong>Duration:</strong> September 1 - September 30, 2024</p>
+              <p><strong>Status:</strong> <span style="color: var(--color-success); font-weight: 600;">Completed</span></p>
+              
+              <h4 style="margin-top: 24px;">Key Activities:</h4>
+              <ul>
+                <li><strong>Week 1:</strong> Topic - Market Discovery (Bootcamp)</li>
+                <li><strong>Week 2:</strong> Topic - Submit Bootcamp Reports</li>
+                <li><strong>Week 3:</strong> Topic - Business Pivotless Stories</li>
+                <li><strong>Week 4:</strong> Topic - Review Team Invitations</li>
+              </ul>
+              
+              <h4 style="margin-top: 24px;">Deliverables:</h4>
+              <ul>
+                <li>Market Discovery Report</li>
+                <li>Customer Interview Summary (minimum 10 interviews)</li>
+                <li>Problem-Solution Fit Analysis</li>
+              </ul>
+              
+              <a href="pages/bootcamp.html" class="btn btn-primary" style="margin-top: 16px;">View Full Bootcamp Details →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 class="accordion-title">Phase 2: Between Bootcamp and Core</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p><strong>Duration:</strong> October 1 - October 15, 2024</p>
+              <p><strong>Status:</strong> <span style="color: var(--color-warning); font-weight: 600;">In Progress</span></p>
+              
+              <h4 style="margin-top: 24px;">Key Activities:</h4>
+              <ul>
+                <li>Team formation and charter development</li>
+                <li>Mentor matching and initial meetings</li>
+                <li>Preparation for Core Program</li>
+                <li>Review of bootcamp learnings</li>
+              </ul>
+              
+              <h4 style="margin-top: 24px;">Deliverables:</h4>
+              <ul>
+                <li>Team Charter</li>
+                <li>Initial Business Model Canvas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 class="accordion-title">Phase 3: Core Program</h3>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <p><strong>Duration:</strong> October 16 - December 15, 2024</p>
+              <p><strong>Status:</strong> <span style="color: var(--color-onyx); font-weight: 600;">Upcoming</span></p>
+              
+              <h4 style="margin-top: 24px;">Modules:</h4>
+              <ul>
+                <li><strong>Module 1:</strong> Customer Discovery & Validation (Weeks 1-3)</li>
+                <li><strong>Module 2:</strong> Business Model Development (Weeks 4-6)</li>
+                <li><strong>Module 3:</strong> Go-to-Market Strategy (Weeks 7-8)</li>
+                <li><strong>Module 4:</strong> Pitch Development & Final Presentations (Weeks 9-10)</li>
+              </ul>
+              
+              <h4 style="margin-top: 24px;">Major Milestones:</h4>
+              <ul>
+                <li>50 Customer Interviews Completed</li>
+                <li>Validated Business Model</li>
+                <li>Final Pitch Presentation</li>
+              </ul>
+              
+              <a href="pages/core-program.html" class="btn btn-primary" style="margin-top: 16px;">View Full Core Program Details →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="section" style="background-color: var(--color-polar);">
+    <div class="container">
+      <h2 class="section-title text-center">QUICK LINKS</h2>
+      
+      <div class="grid grid-3">
+        <a href="pages/about.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">📘</div>
+            <h3 style="margin-bottom: 8px;">About Lab2Market + Welcome Package</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Learn about the program and access onboarding materials</p>
+          </div>
+        </a>
+        
+        <a href="pages/tech-stack.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">💻</div>
+            <h3 style="margin-bottom: 8px;">Tech Stack - Our Software Platforms</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Access all the tools and platforms we use</p>
+          </div>
+        </a>
+        
+        <a href="pages/support-materials.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">📚</div>
+            <h3 style="margin-bottom: 8px;">Support Materials</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Templates, guides, and resources for your journey</p>
+          </div>
+        </a>
+        
+        <a href="pages/bootcamp.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">🚀</div>
+            <h3 style="margin-bottom: 8px;">L2M Prairies | Pre-Program (Bootcamp)</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Bootcamp phase content and materials</p>
+          </div>
+        </a>
+        
+        <a href="pages/core-program.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">🎯</div>
+            <h3 style="margin-bottom: 8px;">Lab2Market Prairies | Core Program</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Core program modules and milestones</p>
+          </div>
+        </a>
+        
+        <a href="pages/team-folders.html" class="card" style="text-decoration: none; color: inherit;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 16px;">📁</div>
+            <h3 style="margin-bottom: 8px;">Team Folders</h3>
+            <p style="color: var(--color-sky-blue); font-size: 14px;">Access your team's shared workspace</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--color-onyx); color: var(--color-white); padding: 48px 0; margin-top: 48px;">
+    <div class="container">
+      <div class="grid grid-3">
+        <div>
+          <h4 style="color: var(--color-primary); margin-bottom: 16px;">Lab2Market Prairies</h4>
+          <p style="font-size: 14px; line-height: 1.6;">Accelerating research-based startup journeys across the Prairies.</p>
+        </div>
+        <div>
+          <h4 style="color: var(--color-primary); margin-bottom: 16px;">Quick Links</h4>
+          <ul style="list-style: none; padding: 0;">
+            <li style="margin-bottom: 8px;"><a href="pages/about.html" style="color: var(--color-white); font-size: 14px;">About</a></li>
+            <li style="margin-bottom: 8px;"><a href="pages/support-materials.html" style="color: var(--color-white); font-size: 14px;">Resources</a></li>
+            <li style="margin-bottom: 8px;"><a href="#" style="color: var(--color-white); font-size: 14px;">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color: var(--color-primary); margin-bottom: 16px;">Contact</h4>
+          <p style="font-size: 14px; line-height: 1.6;">
+            Email: info@lab2market-prairies.ca<br>
+            Support Hours: Mon-Fri, 9AM-5PM CST
+          </p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p style="font-size: 14px;">&copy; 2024 Lab2Market Prairies. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

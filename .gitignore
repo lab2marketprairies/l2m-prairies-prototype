@@ -1,0 +1,17 @@
+# Files to ignore
+.DS_Store
+*.log
+node_modules/
+.env
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*~
