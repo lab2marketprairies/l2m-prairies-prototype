@@ -1,2 +1,2 @@
-# l2m-prairies-prototype
-Prototype for Validate Cohort 7
+```bash
+cd "/Users/giordanj/Documents/Validate Prairies/prototype"
